@@ -1,0 +1,7 @@
+# david-l86/study-notes
+.obsidian/workspace.json
+.DS_Store
+.cache/
+*.bak
+.idea/
+.env.*.local
